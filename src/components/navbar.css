@@ -1,0 +1,6 @@
+.nav a{color:inherit}
+.nav a.active{color:var(--accent)}
+.brand{letter-spacing:0.4px}
+
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:40px;padding:6px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);cursor:pointer}
+.theme-toggle:hover{opacity:0.95}
